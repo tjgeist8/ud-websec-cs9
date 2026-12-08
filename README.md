@@ -34,7 +34,7 @@ The app listens on port 3000.
 ## Project layout
 
 ```
-app.py                 Routes and the note layout
+app.py                 Routes and note data
 templates/home.html    Form and recent notes
 static/style.css
 ```
